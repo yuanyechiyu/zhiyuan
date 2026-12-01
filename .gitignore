@@ -1,0 +1,34 @@
+# ===== 环境变量与密钥（任何目录）=====
+.env
+.env.*
+!.env.example
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# ===== Node =====
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.log
+.eslintcache
+*.tsbuildinfo
+
+# ===== IDE =====
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.sw?
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini

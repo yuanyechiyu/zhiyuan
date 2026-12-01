@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# 环境变量与密钥（真实配置不入库）
+.env
+
+# 系统
+.DS_Store

@@ -1,0 +1,39 @@
+langchain>=1.2
+langchain_community>=1.0.0a1
+langchain-text-splitters>=1.1.1
+langchain-openai>=1.1.11
+langchain-postgres>=0.0.19
+
+# Web 框架与运行
+fastapi
+uvicorn[standard]
+python-multipart
+sse-starlette
+pypdf
+python-docx
+bcrypt==4.0.1
+
+# 配置
+pydantic-settings
+
+# 关系数据库（ORM）
+sqlalchemy
+psycopg[binary]
+
+# Redis
+redis
+
+# 对象存储
+minio
+
+# 认证
+python-jose[cryptography]
+passlib[bcrypt]
+
+# HTTP 客户端（rerank 调用）
+requests
+
+# 阿里云短信
+alibabacloud_dypnsapi20170525
+alibabacloud_tea_openapi
+alibabacloud_tea_util
